@@ -1,0 +1,45 @@
+<div class="app-title">
+    <h1>AMUDDU</h1>
+</div>
+
+<ion-content [fullscreen]="false">
+  <ion-card class="login-card" margin>
+    <ion-card-header>
+      <h2>Login</h2>
+    </ion-card-header>
+    <ion-card-content>
+      <form (ngSubmit)="onLogin()">
+        <ion-item>
+          <ion-label position="stacked">
+            <ion-icon name="mail-outline" slot="start"></ion-icon>
+            Email
+          </ion-label>
+          <ion-input type="email" [(ngModel)]="email" name="email" required></ion-input>
+        </ion-item>
+
+        <ion-item>
+          <ion-label position="stacked">
+            <ion-icon name="lock-closed-outline" slot="start"></ion-icon>
+            Password
+          </ion-label>
+          <ion-input [type]="showPassword ? 'text' : 'password'" [(ngModel)]="password" name="password" required></ion-input>
+          <ion-icon class="eye-toggle" [name]="showPassword ? 'eye-off-outline' : 'eye-outline'" slot="end" (click)="togglePasswordVisibility()"></ion-icon>
+        </ion-item>
+        
+        <div class="messages">
+          <ion-icon name="alert-circle-outline" color="danger" *ngIf="passwordOrEmailError" style="vertical-align: middle; margin-right: 4px;"></ion-icon>
+          <ion-text color="danger" *ngIf="passwordOrEmailError">
+            Invalid email or password
+          </ion-text>
+        </div>
+
+        <ion-button expand="block" type="submit" class="ion-margin-top">Login</ion-button>
+      </form>
+      <div class="signup-link">
+        <span>Don't have an account?</span>
+        <a routerLink="/signup">Sign up</a>
+      </div>
+    </ion-card-content>
+  </ion-card>  
+</ion-content>
+

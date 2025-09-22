@@ -1,0 +1,24 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      My Bookings
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<app-account></app-account>
+
+<ion-content (ionScroll)="onScroll($event)">
+  <ion-grid>
+    <ion-row *ngFor="let booking of myBookings">
+      <ion-col>
+        <app-booking [booking]="booking" (deletedBooking)="refreshBookings()"></app-booking>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+  <ion-infinite-scroll threshold="100px" (ionInfinite)="loadMoreBookings($event)">
+    <ion-infinite-scroll-content loadingSpinner="bubbles" loadingText="Loading more booking..."></ion-infinite-scroll-content>
+  </ion-infinite-scroll>
+</ion-content>
+
+<app-navbar></app-navbar>

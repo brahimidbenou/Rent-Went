@@ -1,0 +1,31 @@
+<ion-card class="car-card">
+  <div class="image-container">
+    <img [src]="'./assets/images/car.webp'" alt="Car Image" class="car-image"/>
+    <div class="car-rating">
+      <ion-icon name="star"></ion-icon> {{ myVehicule.rating | number:'1.2-2' }}
+    </div>
+  </div>
+  <ion-card-header class="card-header">
+    <ion-card-title class="card-title">{{ myVehicule.model }}</ion-card-title>
+    <ion-card-subtitle class="card-subtitle">
+      <ion-icon name="location"></ion-icon>
+      {{ myVehicule.location }}
+    </ion-card-subtitle>
+  </ion-card-header>
+  <ion-card-content class="card-content">
+    <div class="car-info">
+      <div>
+        <ion-icon name="cash"></ion-icon>
+        <span class="car-price">${{ myVehicule.price }}/day</span>
+      </div>
+      <div>
+        <ion-icon name="pricetag"></ion-icon>
+        <span class="car-owner">{{ myVehicule.type }}</span>
+      </div>
+      <ion-buttons>
+        <ion-button expand="block" class="delete-btn" (click)="deleteVehicule()"><ion-icon name="trash"></ion-icon></ion-button>
+        <ion-button expand="block" class="edit-btn" (click)="editVehicule()"><ion-icon name="create"></ion-icon></ion-button>
+      </ion-buttons>
+    </div>
+  </ion-card-content>
+</ion-card>

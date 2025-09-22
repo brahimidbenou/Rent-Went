@@ -1,0 +1,38 @@
+.app-name-loading {
+  font-size: 2.5em;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  color: #3880ff;
+  display: flex;
+  justify-content: center;
+}
+
+.letter {
+  display: inline-block;
+  opacity: 0.8;
+  transform: scale(0.7);
+  animation: growLetter 0.5s forwards;
+}
+
+.letter:nth-child(1) { animation-delay: 0s; }
+.letter:nth-child(2) { animation-delay: 0.2s; }
+.letter:nth-child(3) { animation-delay: 0.4s; }
+.letter:nth-child(4) { animation-delay: 0.6s; }
+.letter:nth-child(5) { animation-delay: 0.8s; }
+.letter:nth-child(6) { animation-delay: 1s; }
+
+@keyframes growLetter {
+  0% {
+    opacity: 0.5;
+    transform: scale(0.5);
+  }
+  60% {
+    opacity: 0.7;
+    transform: scale(1.5);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+

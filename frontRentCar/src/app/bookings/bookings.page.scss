@@ -1,0 +1,29 @@
+ion-header {
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    height: 120px;  
+    border-radius: 0 0 20px 20px; 
+    background-color: #007dfa;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+ion-toolbar {
+    --background: transparent;
+}
+
+ion-title {
+    font-family: 'Montserrat', sans-serif;
+    color: #cae6e6;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+ion-header.scrolled {
+    background-color: rgba(14, 130, 184, 0.9);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}

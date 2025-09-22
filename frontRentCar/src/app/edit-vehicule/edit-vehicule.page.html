@@ -1,0 +1,51 @@
+<ion-header [translucent]="true">
+  <ion-toolbar style="--background: transparent; box-shadow: none;">
+    <ion-buttons slot="end">
+      <ion-button (click)="cancel()">
+        <ion-icon name="close"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+    <ion-title class="centered-title">Edit Vehicle</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="edit-account-container">
+    <form [formGroup]="editForm" (ngSubmit)="onSubmit()">
+      <ion-list lines="full">
+        <ion-item>
+          <ion-label position="stacked"><ion-icon name="car-sport"></ion-icon> Model</ion-label>
+          <ion-input formControlName="model" type="text"></ion-input>
+        </ion-item>
+        <ion-item>
+          <ion-label position="stacked"><ion-icon name="pricetag"></ion-icon> Type</ion-label>
+          <ion-input formControlName="type" type="text"></ion-input>
+        </ion-item>
+        <ion-item>
+          <ion-label position="stacked"><ion-icon name="location"></ion-icon> Location</ion-label>
+          <ion-input formControlName="location" type="text"></ion-input>
+        </ion-item>
+        <ion-item>
+          <ion-label position="stacked"><ion-icon name="cash"></ion-icon> Price</ion-label>
+          <ion-input formControlName="price" type="number"></ion-input>
+        </ion-item>
+        <ion-item>
+          <ion-label position="stacked"><ion-icon name="image"></ion-icon> Poster</ion-label>
+          <ion-input formControlName="poster" type="text"></ion-input>
+        </ion-item>
+        <ion-item>
+          <ion-label position="stacked"><ion-icon name="information-circle"></ion-icon> Description</ion-label>
+          <ion-textarea formControlName="description"></ion-textarea>
+        </ion-item>
+      </ion-list>
+      <div class="messages">
+        <ion-text color="success" *ngIf="successMsg">{{ successMsg }}</ion-text>
+        <ion-text color="danger" *ngIf="errorMsg">{{ errorMsg }}</ion-text>
+      </div>
+      <ion-button expand="block" type="submit" [disabled]="editForm.invalid || loading">
+        <ion-spinner *ngIf="loading" name="dots"></ion-spinner>
+        <span *ngIf="!loading">Update</span>
+      </ion-button>
+    </form>
+  </div>
+</ion-content>

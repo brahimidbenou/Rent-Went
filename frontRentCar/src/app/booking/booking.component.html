@@ -1,0 +1,46 @@
+<ion-card class="car-card">
+  <div class="image-container">
+    <img [src]="'./assets/images/car.webp'" alt="Car Image" class="car-image"/>
+    <div class="car-rating">
+      <ion-icon name="star"></ion-icon> {{ vehicule.rating | number:'1.2-2' }}
+    </div>
+  </div>
+  <ion-card-header class="card-header">
+    <ion-card-title class="card-title">
+      {{ vehicule.model }}
+    </ion-card-title>
+    <ion-card-subtitle class="card-subtitle">
+      <ion-icon name="location"></ion-icon>
+      {{ vehicule.location }}
+    </ion-card-subtitle>
+  </ion-card-header>
+  <ion-card-content class="card-content">
+    <div class="car-info">
+      <div class="dates-div">
+        <div>
+          <ion-icon name="calendar"></ion-icon>
+          <span class="dates"><strong>From:</strong> <span> {{ booking.startingDate | date:'mediumDate' }}</span></span>
+        </div>
+        <div>
+          <ion-icon name="calendar"></ion-icon>
+          <span class="dates"><strong>To:</strong> <span> {{ booking.endingDate | date:'mediumDate' }}</span></span>
+        </div>
+      </div>
+      <ion-button expand="block" class="cancel-button" (click)="deleteBooking()">
+        Cancel
+      </ion-button>
+    </div>
+    <div class="rate-car-section">
+      <label for="rateCar"><strong>Rate this car:</strong></label>
+      <div class="star-rating">
+        <ion-icon *ngFor="let star of [1,2,3,4,5]" 
+                  [name]="rating >= star ? 'star' : 'star-outline'" 
+                  (click)="setRating(star)"
+                  class="rate-star"
+                  [class.selected]="rating >= star">
+        </ion-icon>
+      </div>
+      <ion-button size="small" (click)="submitRating()" [disabled]="!rating">Submit Rating</ion-button>
+    </div>
+  </ion-card-content>
+</ion-card>

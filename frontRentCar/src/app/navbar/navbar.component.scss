@@ -1,0 +1,118 @@
+ion-footer {
+  background: #007dfa;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.10);
+}
+
+ion-toolbar {
+  --background: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: space-between;
+  min-height: 64px;
+  border: none;
+  box-shadow: none;
+}
+
+ion-buttons {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  background-color: transparent;
+}
+
+ion-button {
+  --background: transparent;
+  --color: #cae6e6;
+  margin: 0 0.5rem;
+  border-radius: 8px;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  font-size: 1.2rem;
+  padding: 0.5rem 1.2rem;
+  position: relative;
+}
+
+ion-button.active, ion-button.active:focus, ion-button.active:active {
+  --background: #333;
+  --color: #FFFFFF;
+  font-weight: bold;
+  box-shadow: 0 4px 16px rgba(202,230,230,0.15);
+}
+
+ion-button:hover {
+  --background-color: #353b3f28;
+  --background: transparent;
+  --color: #ffffff;
+  box-shadow: 0 2px 8px rgba(202,230,230,0.10);
+}
+
+ion-icon {
+  font-size: 1.7rem;
+  vertical-align: middle;
+}
+
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  background: #007dfa;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.10);
+  padding: 0.3rem 0;
+}
+
+.bottom-nav a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #cae6e6;
+  text-decoration: none;
+  font-size: 1.1rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 10px;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  font-weight: 500;
+  min-width: 70px;
+}
+
+.bottom-nav a.active, .bottom-nav a.active:focus, .bottom-nav a.active:active {
+  background: #cae6e6;
+  color: #007dfa;
+  font-weight: bold;
+  box-shadow: 0 4px 16px rgba(202,230,230,0.15);
+}
+
+.bottom-nav a:hover {
+  background: #e3f2fd;
+  color: #007dfa;
+  box-shadow: 0 2px 8px rgba(202,230,230,0.10);
+}
+
+.bottom-nav ion-icon {
+  font-size: 1.6rem;
+  margin-bottom: 0.1rem;
+}
+
+.bottom-nav span {
+  font-size: 0.85rem;
+  margin-top: 0.1rem;
+}
+
+@media (max-width: 600px) {
+  .bottom-nav {
+    border-radius: 0;
+    padding: 0.2rem 0;
+  }
+  .bottom-nav a {
+    font-size: 1rem;
+    min-width: 50px;
+    padding: 0.2rem 0.3rem;
+  }
+  .bottom-nav ion-icon {
+    font-size: 1.2rem;
+  }
+  .bottom-nav span {
+    font-size: 0.75rem;
+  }
+}

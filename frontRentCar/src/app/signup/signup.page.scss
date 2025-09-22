@@ -1,0 +1,266 @@
+.app-title {
+    height: 150px;
+    width: 100vw;
+    border-radius: 0 0 20px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #007dfa;
+    margin-bottom: 80px; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+}
+
+.app-title h1 {
+    color: #cae6e6;
+    font-family: 'Montserrat', sans-serif; 
+    font-size: 30px; 
+    font-weight: 800; 
+    letter-spacing: 1px; 
+}
+
+ion-content {
+    --background: #FFFFFF; 
+    display: flex; 
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 40px; 
+    padding-bottom: 40px; 
+}
+
+.login-card {
+    width: 90%; 
+    max-width: 400px; 
+    border-radius: 15px; 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15); 
+    background: #faf9f9;
+    margin: 0 auto; 
+}
+
+.login-card ion-card-header {
+    text-align: center; 
+    padding: 20px 15px 10px; 
+}
+
+.login-card h2 {
+    color: #007dfa; 
+    font-family: 'Arial', sans-serif; 
+    font-size: 30px;
+    font-weight: 750;
+    margin: 0; 
+}
+
+.login-card ion-card-content {
+    padding: 15px 20px 25px;
+}
+
+.login-card ion-item {
+    --padding-start: 0; 
+    --inner-padding-end: 0;
+    margin-bottom: 15px; 
+    --highlight-background: transparent;
+    --border-color: #ddd;
+    --border-width: 0 0 1px 0; 
+    --background: #faf9f9;
+}
+
+.login-card ion-label {
+    color: #333;
+    font-size: 18px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.login-card ion-icon[name="mail-outline"] {
+    color: #1d495a;
+    font-size: 1.3em;
+    margin-right: 4px;
+}
+.login-card ion-icon[name="lock-closed-outline"] {
+    color: #787a06;
+    font-size: 1.3em;
+    margin-right: 4px;
+}
+
+ion-icon[name="alert-circle-outline"] {
+    color: #eb445a;
+    font-size: 1.2em;
+    margin-right: 4px;
+    vertical-align: middle;
+}
+
+ion-text[color="danger"] {
+    color: #eb445a !important;
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 0.2px;
+}
+
+.login-card ion-input {
+    --padding-start: 0;
+    --padding-end: 0;
+    --padding-top: 8px;
+    --padding-bottom: 8px;
+    font-size: 16px;
+    color: #333;
+    --placeholder-color: #999;
+    --placeholder-opacity: 0.8;
+}
+
+.login-card ion-button {
+    --background: linear-gradient(90deg, #007dfa 50%, #67c6f1 100%);
+    --background-activated: #0a648c;
+    --background-hover: #0a648c;
+    --color: #fff;
+    height: 48px;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(14, 130, 184, 0.10);
+    margin-top: 28px;
+    transition: transform 0.1s;
+}
+.login-card ion-button:active {
+    transform: scale(0.97);
+}
+
+.signup-card {
+    width: 90%;
+    max-width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    background: #faf9f9;
+    margin: 0 auto;
+}
+
+.signup-card ion-card-header {
+    text-align: center;
+    padding: 20px 15px 10px;
+}
+
+.signup-card h2 {
+    color: #007dfa;
+    font-family: 'Arial', sans-serif;
+    font-size: 30px;
+    font-weight: 750;
+    margin: 0;
+}
+
+.signup-card ion-card-content {
+    padding: 15px 20px 25px;
+}
+
+.signup-card ion-item {
+    --padding-start: 0;
+    --inner-padding-end: 0;
+    margin-bottom: 15px;
+    --highlight-background: transparent;
+    --border-color: #ddd;
+    --border-width: 0 0 1px 0;
+    --background: #faf9f9;
+}
+
+.signup-card ion-label {
+    color: #333;
+    font-size: 18px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.signup-card ion-icon[name="person-outline"] {
+    color: #1d495a;
+    font-size: 1.3em;
+    margin-right: 4px;
+}
+.signup-card ion-icon[name="mail-outline"] {
+    color: #1d495a;
+    font-size: 1.3em;
+    margin-right: 4px;
+}
+.signup-card ion-icon[name="lock-closed-outline"] {
+    color: #787a06;
+    font-size: 1.3em;
+    margin-right: 4px;
+}
+
+ion-icon[name="alert-circle-outline"] {
+    color: #eb445a;
+    font-size: 1.2em;
+    margin-right: 4px;
+    vertical-align: middle;
+}
+
+ion-text[color="danger"] {
+    color: #eb445a !important;
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 0.2px;
+}
+
+.signup-card ion-input {
+    --padding-start: 0;
+    --padding-end: 0;
+    --padding-top: 8px;
+    --padding-bottom: 8px;
+    font-size: 16px;
+    color: #333;
+    --placeholder-color: #999;
+    --placeholder-opacity: 0.8;
+}
+
+.signup-card ion-button {
+    --background: linear-gradient(90deg, #007dfa 50%, #67c6f1 100%);
+    --background-activated: #0a648c;
+    --background-hover: #0a648c;
+    --color: #fff;
+    height: 48px;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(14, 130, 184, 0.10);
+    margin-top: 28px;
+    transition: transform 0.1s;
+}
+.signup-card ion-button:active {
+    transform: scale(0.97);
+}
+
+.login-link {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 1em;
+  color: #666;
+}
+.login-link a {
+  color: #3880ff;
+  text-decoration: none;
+  font-weight: 500;
+  margin-left: 6px;
+  transition: color 0.2s;
+}
+.login-link a:hover {
+  color: #2656a6;
+  text-decoration: underline;
+}
+
+.eye-toggle {
+  cursor: pointer;
+  font-size: 1.3em;
+  color: #888;
+  margin-left: 8px;
+  margin-right: 0;
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  transition: color 0.2s;
+  z-index: 10;
+}
+.eye-toggle:hover {
+  color: #3880ff;
+}

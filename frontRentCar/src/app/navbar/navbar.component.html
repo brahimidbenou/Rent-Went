@@ -1,0 +1,18 @@
+<ion-footer>
+  <ion-toolbar>
+    <nav class="bottom-nav">
+      <a [routerLink]="'/home'" [class.active]="isActive('/home')">
+        <ion-icon name="home-outline"></ion-icon>
+        <span>Home</span>
+      </a>
+      <a [routerLink]="`/bookings/${userId}`" [class.active]="isActive(`/bookings/:userId`)">
+        <ion-icon name="cart-outline"></ion-icon>
+        <span>Bookings</span>
+      </a>
+      <a [routerLink]="'/my-vehicules'" [class.active]="isActive('/my-vehicules')">
+        <ion-icon name="car-outline"></ion-icon>
+        <span>My Vehicles</span>
+      </a>
+    </nav>
+  </ion-toolbar>
+</ion-footer>

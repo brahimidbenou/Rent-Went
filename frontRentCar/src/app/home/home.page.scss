@@ -1,0 +1,62 @@
+ion-header {
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: 120px;  
+  border-radius: 0 0 20px 20px; 
+  background-color: #007dfa;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+ion-toolbar {
+  --background: transparent;
+}
+
+ion-title {
+  font-family: 'Montserrat', sans-serif;
+  color: #cae6e6;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+ion-header.scrolled {
+  background-color: rgba(14, 130, 184, 0.9);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+ion-searchbar {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto 0 auto;
+  display: block;
+  --background: transparent;
+  --box-shadow: 0 2px 12px rgba(0, 125, 250, 0.10);
+  --border-radius: 18px;
+  --placeholder-color: #aaa;
+  --color: #222;
+  border: none;
+  transition: box-shadow 0.2s, border 0.2s;
+  position: static;
+  z-index: 1;
+}
+
+ion-searchbar:focus-within {
+  --box-shadow: 0 4px 18px rgba(0, 125, 250, 0.18);
+}
+
+ion-searchbar .searchbar-input-container {
+  border-radius: 18px;
+}
+
+ion-searchbar .searchbar-input {
+  font-size: 1.1rem;
+  padding: 12px 16px;
+}
+
+ion-content {
+  padding-top: 0 !important;
+}

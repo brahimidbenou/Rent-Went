@@ -1,0 +1,80 @@
+<ion-header [translucent]="true">
+  <ion-toolbar style="--background: transparent; box-shadow: none;">
+    <ion-buttons slot="start">
+      <ion-button (click)="goBack()">
+        <ion-icon name="arrow-back-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+    <ion-title class="centered-title">Vehicle Details</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-card class="details-card">
+    <ion-card-content>
+      <img [src]="'./assets/images/car.webp'" alt="Car Image" class="car-image"/>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-list lines="none" class="details-list">
+    <ion-item>
+      <ion-label>
+        <h2 class="detail-title"><ion-icon name="car-sport"></ion-icon> {{ vehicule.model }}</h2>
+        <p class="detail-value"><ion-icon name="cash"></ion-icon> Price Per Day: <span class="price">{{ vehicule.price }} $</span></p>
+      </ion-label>
+    </ion-item>
+    <ion-item>
+      <ion-label>
+        <p class="detail-value"><ion-icon name="person"></ion-icon> Owner: <span>{{ vehicule.owner }}</span></p>
+        <p class="detail-value"><ion-icon name="pricetag"></ion-icon> Category: <span>{{ vehicule.type }}</span></p>
+        <p class="detail-value"><ion-icon name="location"></ion-icon> Location: <span>{{ vehicule.location }}</span></p>
+      </ion-label>
+    </ion-item>
+    <ion-item>
+      <ion-label>
+        <h3 class="detail-title"><ion-icon name="information-circle"></ion-icon> Description</h3>
+        <p class="detail-desc">
+          {{ vehicule.description }}
+        </p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+
+  <ion-list lines="none" class="date-list">
+    <ion-item>
+      <ion-label><ion-icon name="calendar"></ion-icon>Pick-Up Date</ion-label>
+      <ion-datetime-button datetime="pickup"></ion-datetime-button>
+      <ion-modal [keepContentsMounted]="true">
+        <ng-template>
+          <ion-datetime id="pickup" [(ngModel)]="pickupDate"></ion-datetime>
+        </ng-template>
+      </ion-modal>
+    </ion-item>
+    <ion-item>
+      <ion-label><ion-icon name="calendar"></ion-icon>Drop-Off Date</ion-label>
+      <ion-datetime-button datetime="dropoff"></ion-datetime-button>
+      <ion-modal [keepContentsMounted]="true">
+        <ng-template>
+          <ion-datetime id="dropoff" [(ngModel)]="dropoffDate"></ion-datetime>
+        </ng-template>
+      </ion-modal>
+    </ion-item>
+    <ion-item *ngIf="isDateInvalid" lines="none">
+      <ion-label color="danger">
+        <ion-icon name="alert-circle"></ion-icon> Drop-off date must be after pick-up date.
+      </ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>
+
+<ion-footer slot="fixed">
+  <ion-toolbar>
+    <div class="footer-info" slot="start">
+      <ion-label class="footer-label">Total price:</ion-label>
+      <ion-label class="footer-price">{{ totalPrice }} $</ion-label>
+    </div>
+    <ion-buttons slot="end">
+      <ion-button class="reserve-btn" (click)="bookVehicule()">Reserve</ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-footer>

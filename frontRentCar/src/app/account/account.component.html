@@ -1,0 +1,27 @@
+<div class="account-dropdown-wrapper">
+  <div id="accountDropdownBtn" (click)="toggleDropdown()">
+    <ion-icon name="person-circle-outline"></ion-icon>
+    <ion-icon 
+      name="chevron-down-outline" 
+      [ngClass]="{'rotate': dropdownOpen}" 
+      class="chevron-icon">
+    </ion-icon>
+  </div>
+  <div class="dropdown-box" [class.show]="dropdownOpen" *ngIf="true">
+    <ion-list>
+      <ion-item>
+        <ion-icon name="person"></ion-icon>
+        <span class="capitalize-username">{{ userName }}</span>
+      </ion-item>
+      <ion-item button (click)="onModifyAccount()">
+        <ion-icon name="create-outline" slot="start"></ion-icon>
+        Edit Account
+      </ion-item>
+      <ion-item button (click)="onLogout()">
+        <ion-icon name="log-out-outline" slot="start"></ion-icon>
+        Log Out
+      </ion-item>
+    </ion-list>
+  </div>
+</div>
+

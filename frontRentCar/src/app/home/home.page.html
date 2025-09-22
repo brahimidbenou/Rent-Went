@@ -1,0 +1,27 @@
+<ion-header [class.scrolled]="headerScrolled">
+  <ion-toolbar>
+    <ion-title>
+      Home
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<app-account></app-account>
+
+<ion-searchbar [(ngModel)]="search" (ngModelChange)="searchVehicules()" placeholder="Search for a vehicle"></ion-searchbar>
+
+
+<ion-content (ionScroll)="onScroll($event)">
+  <ion-grid>
+    <ion-row *ngFor="let vehicule of vehicules">
+      <ion-col>
+        <app-vehicule [vehicule]="vehicule"></app-vehicule>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+  <ion-infinite-scroll threshold="100px" (ionInfinite)="loadMore($event)">
+    <ion-infinite-scroll-content loadingSpinner="bubbles" loadingText="Loading more vehicles..."></ion-infinite-scroll-content>
+  </ion-infinite-scroll>
+</ion-content>
+
+<app-navbar></app-navbar>

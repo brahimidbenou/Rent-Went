@@ -1,0 +1,7 @@
+{
+  "name": "frontRentCar",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
